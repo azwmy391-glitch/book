@@ -1767,7 +1767,7 @@ const SITE_COPY = {
   ar: {
     pageTitle: "بيت الكتاب | مكتبة رقمية",
     metaDescription: "بيت الكتاب — مكتبة عربية تفاعلية للقراءة الهادئة.",
-    brandMark: "الكتاب", brandName: "بيت الكتاب", brandAria: "بيت الكتاب — الصفحة الرئيسية",
+    brandMark: "🕮", brandName: "بيت الكتاب", brandAria: "بيت الكتاب — الصفحة الرئيسية",
     navLabel: "التنقل الرئيسي", navLibrary: "المكتبة",
     heroEyebrow: "مكتبة تفاعلية · قراءة بهدوء",
     heroTitle: "حكايات تفتح<br>على مهل<span>مكتبة بيت الكتاب الرقمية</span>",
@@ -1787,7 +1787,7 @@ const SITE_COPY = {
   en: {
     pageTitle: "Beit Al-Kitab | Digital Library",
     metaDescription: "Beit Al-Kitab — an interactive digital library for calm reading.",
-    brandMark: "BOOK", brandName: "Book House", brandAria: "Book House — Home",
+    brandMark: "🕮", brandName: "Book House", brandAria: "Book House — Home",
     navLabel: "Main navigation", navLibrary: "Library",
     heroEyebrow: "INTERACTIVE LIBRARY · READ AT YOUR PACE",
     heroTitle: "Stories unfold<br>at your pace<span>BEIT AL-KITAB · DIGITAL LIBRARY</span>",
@@ -1807,7 +1807,7 @@ const SITE_COPY = {
   hi: {
     pageTitle: "किताब घर | डिजिटल पुस्तकालय",
     metaDescription: "किताब घर — शांत और सुकूनभरी पढ़ाई के लिए एक इंटरैक्टिव डिजिटल पुस्तकालय।",
-    brandMark: "किताब", brandName: "किताब घर", brandAria: "किताब घर — मुख्य पृष्ठ",
+    brandMark: "🕮", brandName: "किताब घर", brandAria: "किताब घर — मुख्य पृष्ठ",
     navLabel: "मुख्य नेविगेशन", navLibrary: "पुस्तकालय",
     heroEyebrow: "इंटरैक्टिव पुस्तकालय · अपनी गति से पढ़ें",
     heroTitle: "कहानियाँ खुलें<br>आपकी अपनी गति से<span>डिजिटल पुस्तकालय</span>",

@@ -1828,15 +1828,15 @@ const SITE_COPY = {
 
 const BOOK_COPY = {
   ar: {
-    king: { title: "ملك الظلال", latin: "KING OF SHADOWS", tag: "ثلاثية · 3 لغات", summary: "ملحمة درامية غامضة تسبر أغوار القوة والظلال في عوالم الصراع والولاء، للكاتب RAYA.", features: ["العربية · English · हिन्दी", "فهرس الفصول", "تنقل فوري واضح"], coverTitle: "ملك<br>الظلال" },
+    king: { title: "ملك الظلال", latin: "KING OF SHADOWS", tag: "رواية تفاعلية", summary: "ملحمة درامية غامضة تسبر أغوار القوة والظلال في عوالم الصراع والولاء، للكاتب RAYA.", features: ["العربية · English · हिन्दी", "فهرس الفصول", "تنقل فوري واضح"], coverTitle: "ملك<br>الظلال" },
     awna: { title: "الأونة", latin: "AL-AWNA", tag: "رواية تفاعلية", summary: "قصة عربية تفاعلية مشوّقة تأخذك في رحلة أدبية إنسانية مؤثرة عبر أسرار قصر الرمال القديم.", features: ["العربية · English · हिन्दी", "صفحات مريحة للقراءة", "قراءة هادئة بدون صوت"], coverTitle: "الأونة" }
   },
   en: {
-    king: { title: "King of Shadows", latin: "A RAYA NOVEL", tag: "TRILOGY · 3 LANGUAGES", summary: "A mysterious dramatic saga exploring power, loyalty, and the shadows behind conflict, written by RAYA.", features: ["Arabic · English · Hindi", "Chapter index", "Smooth page navigation"], coverTitle: "King of<br>Shadows" },
+    king: { title: "King of Shadows", latin: "A RAYA NOVEL", tag: "INTERACTIVE NOVEL", summary: "A mysterious dramatic saga exploring power, loyalty, and the shadows behind conflict, written by RAYA.", features: ["Arabic · English · Hindi", "Chapter index", "Smooth page navigation"], coverTitle: "King of<br>Shadows" },
     awna: { title: "Al-Awna", latin: "A RAYA NOVEL", tag: "INTERACTIVE NOVEL", summary: "An engaging Arabic story that takes you on a moving literary journey through the secrets of the ancient Sand Palace.", features: ["Arabic · English · Hindi", "Comfortable reading pages", "Quiet reading experience"], coverTitle: "Al-Awna" }
   },
   hi: {
-    king: { title: "सायों का बादशाह", latin: "RAYA की कहानी", tag: "त्रयी · 3 भाषाएँ", summary: "शक्ति, वफ़ादारी और संघर्ष की परछाइयों को खोजती एक रहस्यमयी गाथा, लेखक RAYA की ओर से।", features: ["अरबी · अंग्रेज़ी · हिंदी", "अध्याय सूची", "आसान पन्ना नेविगेशन"], coverTitle: "सायों का<br>बादशाह" },
+    king: { title: "सायों का बादशाह", latin: "RAYA की कहानी", tag: "इंटरैक्टिव उपन्यास", summary: "शक्ति, वफ़ादारी और संघर्ष की परछाइयों को खोजती एक रहस्यमयी गाथा, लेखक RAYA की ओर से।", features: ["अरबी · अंग्रेज़ी · हिंदी", "अध्याय सूची", "आसान पन्ना नेविगेशन"], coverTitle: "सायों का<br>बादशाह" },
     awna: { title: "अल-अवना", latin: "RAYA की कहानी", tag: "इंटरैक्टिव उपन्यास", summary: "एक दिलचस्प अरबी कहानी, जो आपको प्राचीन रेत महल के रहस्यों से भरी भावनात्मक साहित्यिक यात्रा पर ले जाती है।", features: ["अरबी · अंग्रेज़ी · हिंदी", "आरामदायक पठन पृष्ठ", "शांत पठन अनुभव"], coverTitle: "अल-अवना" }
   }
 };

@@ -1638,3 +1638,16 @@ a {
     font-size: 0.85rem;
   }
 }
+
+
+/* Third title: Fire Behind the Shadows */
+.cover-fire {
+  background: radial-gradient(circle at 50% 34%, rgba(220, 77, 42, 0.5), transparent 43%),
+              linear-gradient(145deg, #55201c 0%, #241017 58%, #0b0b12 100%);
+}
+
+.book-card:nth-child(3):last-child {
+  grid-column: 1 / -1;
+  width: 100%;
+  justify-self: stretch;
+}

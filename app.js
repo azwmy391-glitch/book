@@ -1945,7 +1945,7 @@ function renderShell() {
       <header class="site-header container" data-testid="site-header">
         <nav class="nav-bar" aria-label="التنقل الرئيسي" data-testid="site-navigation">
           <a class="brand" href="#top" data-testid="site-logo" aria-label="بيت الكتاب — الصفحة الرئيسية">
-            <span class="brand-mark" data-testid="brand-mark" aria-hidden="true">الكتاب</span>
+            <span class="brand-mark" aria-hidden="true"><img src="book.png" alt="" /></span>
             <span class="brand-copy"><span class="brand-name" data-testid="brand-name">بيت الكتاب</span><span class="brand-sub">BEIT AL-KITAB</span></span>
           </a>
           <div class="nav-actions">
@@ -2008,7 +2008,6 @@ function setSiteLanguage(lang) {
   const description = document.querySelector('meta[name="description"]');
   if (description) description.setAttribute("content", copy.metaDescription);
 
-  setText('[data-testid="brand-mark"]', copy.brandMark);
   setText('[data-testid="brand-name"]', copy.brandName);
   const logo = document.querySelector('[data-testid="site-logo"]');
   if (logo) logo.setAttribute("aria-label", copy.brandAria);
